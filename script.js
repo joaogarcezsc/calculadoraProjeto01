@@ -14,7 +14,6 @@ formulario.addEventListener("submit", (evt) => {
   formulario.reset();
 
   arrayCadastros.forEach((item) => {
-    console.log(item);
     const exibicao = document.createElement("div");
     exibicao.classList.add("exibicao");
     exibicao.innerHTML = `
