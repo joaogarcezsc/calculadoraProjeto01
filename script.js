@@ -24,3 +24,5 @@ formulario.addEventListener("submit", (evt) => {
     exibicaoContainer.appendChild(exibicao);
   });
 });
+
+console.log('teste')
