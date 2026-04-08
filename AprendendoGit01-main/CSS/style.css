@@ -1,0 +1,76 @@
+*body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+body {
+    background-color: #d2d2d2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-cadastro {
+    background-color: #ffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #000;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.grupo-input label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.grupo-input input {
+    width: 336px;
+    height: 24px;
+    border-radius: 4px;
+    border: 2px solid #000;
+}
+
+.btn-enviar {
+    transition: all 0.3s ease;
+    width: 344px;
+    height: 42px;
+    border-radius: 8px;
+    border: 2px solid #000;
+    color: #000;
+    background-color: #61cc4c;
+}
+
+.btn-enviar:hover {
+    cursor: pointer;
+    transform: translateY(-4px);
+    background-color: #ff2600;
+}
+
+.card-pessoa {
+    background: #fff;
+    padding: 16px;
+    margin-top: 16px;
+    border-radius: 8px;
+    border-left: 6px solid #28a745;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card-pessoa p {
+    margin-bottom: 8px;
+}
